@@ -1,0 +1,2 @@
+Welcome to the DiscordBotJS wiki!
+I hope that everyone is ready for these bots bc they are going to be going to work like know one has ever seen bf and they best thing is is that we still won't see them. That's why I call them ninjas.
